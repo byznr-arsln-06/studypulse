@@ -1,0 +1,106 @@
+{
+  "info": {
+    "name": "StudyPulse API Collection",
+    "_postman_id": "7f3e21b8-62a9-4a8e-9b24-studypulse001",
+    "description": "StudyPulse RESTful API uç noktaları için örnek Postman koleksiyonu (Kimlik Doğrulama, Müfredat, Planlayıcı, Deneme/Soru Takibi ve Admin).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5050"
+    },
+    {
+      "key": "accessToken",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/health"
+      }
+    },
+    {
+      "name": "Auth - Register Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fullName\": \"Deneme Öğrenci\",\n  \"email\": \"yeni.ogrenci@studypulse.local\",\n  \"password\": \"Ogrenci123!\",\n  \"role\": \"Student\",\n  \"targetExam\": \"Yks\",\n  \"scoreBranch\": \"YksSay\"\n}"
+        },
+        "url": "{{baseUrl}}/api/auth/register"
+      }
+    },
+    {
+      "name": "Auth - Login",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"ogrenci@studypulse.local\",\n  \"password\": \"Ogrenci123!\"\n}"
+        },
+        "url": "{{baseUrl}}/api/auth/login"
+      }
+    },
+    {
+      "name": "Profile - Get Me",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{accessToken}}" }],
+        "url": "{{baseUrl}}/api/profile/me"
+      }
+    },
+    {
+      "name": "Curriculum - Get Subjects",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{accessToken}}" }],
+        "url": "{{baseUrl}}/api/curriculum/subjects?examType=Yks"
+      }
+    },
+    {
+      "name": "Planner - Create Plan Item",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{accessToken}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"subjectId\": null,\n  \"topicId\": null,\n  \"title\": \"TYT Matematik Problemler Tekrarı\",\n  \"plannedDate\": \"2027-01-02\",\n  \"plannedStartTime\": \"10:00:00\",\n  \"plannedMinutes\": 45\n}"
+        },
+        "url": "{{baseUrl}}/api/planner"
+      }
+    },
+    {
+      "name": "Practice - Get Mock Exams",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{accessToken}}" }],
+        "url": "{{baseUrl}}/api/practice/mocks"
+      }
+    },
+    {
+      "name": "Analytics - Dashboard Summary",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{accessToken}}" }],
+        "url": "{{baseUrl}}/api/analytics/dashboard"
+      }
+    },
+    {
+      "name": "Admin - System Overview (Admin Role)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{accessToken}}" }],
+        "url": "{{baseUrl}}/api/admin/overview"
+      }
+    }
+  ]
+}
