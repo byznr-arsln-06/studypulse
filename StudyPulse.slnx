@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StudyPulse.Api/StudyPulse.Api.csproj" />
+    <Project Path="src/StudyPulse.Application/StudyPulse.Application.csproj" />
+    <Project Path="src/StudyPulse.Domain/StudyPulse.Domain.csproj" />
+    <Project Path="src/StudyPulse.Infrastructure/StudyPulse.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/StudyPulse.IntegrationTests/StudyPulse.IntegrationTests.csproj" />
+    <Project Path="tests/StudyPulse.UnitTests/StudyPulse.UnitTests.csproj" />
+  </Folder>
+</Solution>

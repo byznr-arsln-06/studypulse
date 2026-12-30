@@ -1,0 +1,39 @@
+# .NET / Visual Studio / Rider
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+publish/
+App_Data/
+
+# Local Secrets & Config
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Local.json
+.env
+.env.local
+.env.*.local
+
+# SQLite / Local DB files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Node.js / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+frontend/tsconfig.tsbuildinfo
+npm-debug.log*
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
