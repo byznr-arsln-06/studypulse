@@ -1,11 +1,11 @@
 # StudyPulse — YKS & KPSS Akıllı Çalışma ve Takip Platformu
 
-[![Canlı Demo](https://img.shields.io/badge/Canlı%20Demo-Vercel-black)](https://CANLI_FRONTEND_URL_BURAYA)
-[![Canlı API / Swagger](https://img.shields.io/badge/Canlı%20API%20%2F%20Swagger-Render-46E3B7)](https://CANLI_API_URL_BURAYA/swagger)
+[![Canlı Demo](https://img.shields.io/badge/Canlı%20Demo-Vercel-black)](https://studypulse-chi-five.vercel.app)
+[![Canlı API / Swagger](https://img.shields.io/badge/Canlı%20API%20%2F%20Swagger-Render-46E3B7)](https://studypulse-api-ymw1.onrender.com/swagger)
 
-* **Canlı Demo (Frontend):** [https://CANLI_FRONTEND_URL_BURAYA](https://CANLI_FRONTEND_URL_BURAYA) *(Canlı yayın sonrası güncellenecek)*
-* **Canlı API / Swagger UI:** [https://CANLI_API_URL_BURAYA/swagger](https://CANLI_API_URL_BURAYA/swagger) *(Canlı yayın sonrası güncellenecek)*
-* **Demo Video (60–90 sn):** [YouTube Liste Dışı / Google Drive Bağlantısı](https://DEMO_VIDEO_LINKI_BURAYA) *(Video yüklendikten sonra güncellenecek)*
+* **Canlı Demo (Frontend):** [https://studypulse-chi-five.vercel.app](https://studypulse-chi-five.vercel.app)
+* **Canlı API / Swagger UI:** [https://studypulse-api-ymw1.onrender.com/swagger](https://studypulse-api-ymw1.onrender.com/swagger) *(Not: Render ücretsiz plan uykudaysa ilk istekte 20–40 sn açılış süresi alabilir)*
+* **Demo GIF (60 sn):** [StudyPulse 60 Saniyelik Canlı Kullanım GIF'i](assets/demo.gif)
 
 ---
 
@@ -83,15 +83,21 @@ Uygulama ilk çalıştırmada (ilgili ortam değişkenleri tanımlandığında) 
 
 ---
 
-## Ekran Görüntüleri
+## Demo GIF (60 sn) ve Ekran Görüntüleri
 
-| Masaüstü (Ana Sayfa) | Masaüstü (Yönetim Paneli) |
-| :---: | :---: |
-| ![Masaüstü Ana Sayfa](assets/desktop-home.png) | ![Masaüstü Yönetim Paneli](assets/desktop-admin.png) |
+![StudyPulse 60 Saniyelik Canlı Demo GIF](assets/demo.gif)
 
-| Mobil Görünüm | Swagger / OpenAPI Dokümantasyonu |
+| Masaüstü (Ana Sayfa) | Masaüstü (Öğrenci Paneli) |
 | :---: | :---: |
-| ![Mobil Görünüm](assets/mobile-home.png) | ![Swagger UI](assets/swagger-api.png) |
+| ![Masaüstü Ana Sayfa](assets/desktop-home.png) | ![Masaüstü Öğrenci Paneli](assets/desktop-dashboard.png) |
+
+| Masaüstü (Yönetim Paneli) | Swagger / OpenAPI Dokümantasyonu |
+| :---: | :---: |
+| ![Masaüstü Yönetim Paneli](assets/desktop-admin.png) | ![Swagger UI](assets/swagger-api.png) |
+
+| Mobil (Ana Sayfa • 390x844) | Mobil (Öğrenci Paneli • 390x844) |
+| :---: | :---: |
+| ![Mobil Ana Sayfa](assets/mobile-home.png) | ![Mobil Öğrenci Paneli](assets/mobile-dashboard.png) |
 
 ---
 
